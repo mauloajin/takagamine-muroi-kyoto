@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "鷹峯 むろい｜京都北大路 和食 Omakase Kaiseki",
+    "weeklyHours": {
+      "日曜日の営業時間": "12:00-14:00, 18:00-22:00",
+      "月曜日の営業時間": "12:00-14:00, 18:00-22:00",
+      "火曜日の営業時間": "",
+      "水曜日の営業時間": "12:00-14:00, 18:00-22:00",
+      "木曜日の営業時間": "12:00-14:00, 18:00-22:00",
+      "金曜日の営業時間": "12:00-14:00, 18:00-22:00",
+      "土曜日の営業時間": "12:00-14:00, 18:00-22:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=15529052348931675081"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=15529052348931675081",
+    "https://restaurant.ikyu.com/116832",
+    "http://muroi.shop/"
+  ],
+  "photoSource": {
+    "folder": "12tuEGPhwWXCTH2NgPCNW-k-oSDTT_MMt",
+    "hero": {
+      "driveId": "1MiF1fZ26wLN-L5s83qwtHC9YjH7Dsl8m",
+      "title": "IMG_4870.JPG",
+      "width": 1400,
+      "height": 933
+    },
+    "detail": {
+      "driveId": "1XMX8yoSiyXdjgmbfbLOjPGgyGpU4PbfA",
+      "title": "IMG_4867.JPG",
+      "width": 1078,
+      "height": 1078
+    }
+  },
+  "omissions": [
+    "投稿は駐車3台、予約媒体1台で相違。駐車台数未掲載。昼終了時刻はGoogle14時を優先。",
+    "Instagram URLはGoogle投稿・既存店舗資料由来。直接HTTPは環境DNS制限、Web経由もInstagram取得不可のためプロフィール本文は未検証。公開前の最終URL確認は親へ引き継ぎ。",
+    "通常営業時間はGoogle CSVを優先しJP・ENを統一。公式・予約媒体の差分は顧客向け本文に調査報告として掲載しない。"
+  ]
+}
